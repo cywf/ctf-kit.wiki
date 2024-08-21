@@ -1,7 +1,3 @@
-# Welcome to the CTF-Kit Repository
-
-## Introduction
-
 Welcome to the CTF-Kit repository! This project is designed to be a collaborative and evolving resource for anyone interested in participating in Capture The Flag (CTF) competitions. Whether you're a seasoned veteran or a newcomer to the world of CTFs, this repository aims to provide you with the tools, resources, and knowledge you need to succeed.
 
 ## Vision and Goals
