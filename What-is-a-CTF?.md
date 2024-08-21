@@ -1,5 +1,3 @@
-# What is a CTF?
-
 ## 1. Introduction
 
 ### What is a Capture The Flag (CTF)?
