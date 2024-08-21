@@ -1,6 +1,3 @@
-## 1. Introduction
-
-### What is a Jeopardy-Style CTF?
 A Jeopardy-style Capture The Flag (CTF) is a popular format in cybersecurity competitions where participants solve a series of challenges in various categories to earn points. The format is named after the game show "Jeopardy!" where participants select from a board of categories, each containing questions or tasks of varying difficulty levels and point values. Unlike other CTF formats like Attack-Defense or King of the Hill, Jeopardy-style CTFs are more focused on individual challenge-solving rather than real-time attacks and defenses.
 
 ## 2. How Jeopardy-Style CTFs Work
