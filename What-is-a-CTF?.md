@@ -1,5 +1,3 @@
-## 1. Introduction
-
 ### What is a Capture The Flag (CTF)?
 A Capture The Flag (CTF) competition is a cybersecurity event designed to teach and test a variety of computer skills. CTFs are popular among security enthusiasts, professionals, and students as they provide a practical, hands-on way to learn about various aspects of cybersecurity. The primary goal in a CTF is to solve a series of challenges, each of which involves finding a "flag"—a specific string of text that can be submitted for points.
 
